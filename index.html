@@ -1,4 +1,142 @@
-<!DOCTYPE html><!DOCTYPE html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cakes Connect Uganda - Merry Christmas - Chef Eddy & Aaron Kay</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body { font-family: Arial; margin: 0; background: #fff8f8; text-align: center; }
+.top { background: white; padding: 15px; display: flex; justify-content: space-between; align-items: center; }
+.top b { color: #cc0000; font-size: 20px; }
+.christmas-bar { background: #cc0000; color: white; padding: 12px; font-weight: bold; font-size: 18px; overflow: hidden; white-space: nowrap; }
+.christmas-bar span { display: inline-block; animation: move 12s linear infinite; }
+@keyframes move { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
+
+/* HERO - TRANSPARENT TEXT, NO WHITE BOXES */
+.hero { background-image: url('white-rose-cake.jpg'); background-size: cover; background-position: center; height: 560px; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 20px; position: relative; }
+.hero::before { content:''; position:absolute; top:0; left:0; right:0; bottom:0; background: rgba(0,0,0,0.25); }
+.hero > * { position: relative; z-index: 2; }
+.hero h1 { color: white; font-size: 40px; margin: 5px; text-shadow: 3px 3px 8px #000; background: transparent !important; padding: 0; }
+.hero p { color: white; font-weight: bold; font-size: 19px; text-shadow: 2px 2px 6px #000; background: transparent !important; padding: 0; margin: 6px; }
+.btn { background: #25D366; color: white; padding: 15px 25px; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: 18px; display: inline-block; margin: 5px; }
+.btn-red { background: #cc0000; }
+.btn-gold { background: #ff9900; color: white; }
+
+/* ALL BOXES NOW HAVE CAKEY BACKGROUND - BEAUTIFUL + BLUR */
+.box { margin: 15px; padding: 20px; border-radius: 15px; text-align: left; border: 2px solid #ffcccc; position: relative; overflow: hidden; background-size: cover; background-position: center; color: #333; }
+.box::before { content:''; position:absolute; top:0; left:0; right:0; bottom:0; background: rgba(255,255,255,0.85); backdrop-filter: blur(2px); }
+.box > * { position: relative; z-index: 2; }
+.box-cake1 { background-image: url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800'); }
+.box-cake2 { background-image: url('https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=800'); }
+.box-cake3 { background-image: url('https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=800'); }
+.box-cake4 { background-image: url('https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=800'); }
+
+/* CHRISTMAS BOX - BLURRED BEAUTIFUL CAKE BACKGROUND + SUNFLOWERS */
+.christmas-box { background-image: url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1000'); background-size: cover; background-position: center; border: 3px dashed #cc0000; }
+.christmas-box::before { background: rgba(255,255,255,0.70); backdrop-filter: blur(4px); }
+
+.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 0 15px; }
+.card { background: white; border-radius: 12px; overflow: hidden; border: 1px solid #eee; }
+.card img { width: 100%; height: 200px; object-fit: cover; }
+.card p { font-weight: bold; padding: 0 10px; }
+.card a { display: block; background: #cc0000; color: white; padding: 12px; text-decoration: none; font-weight: bold; }
+.view { display: block; background: white !important; color: #cc0000 !important; border: 2px solid #cc0000; }
+.detail { background: white; margin: 15px; padding: 20px; border-radius: 15px; text-align: left; border: 3px solid #cc0000; }
+.detail img { width: 100%; border-radius: 10px; height: 280px; object-fit: cover; }
+.footer { background-image: url('https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=1000'); background-size: cover; background-position: center; color: #333; padding: 25px; text-align: left; border-top: 3px solid #cc0000; position: relative; }
+.footer::before { content:''; position:absolute; top:0; left:0; right:0; bottom:0; background: rgba(255,255,255,0.90); }
+.footer > * { position: relative; z-index: 2; }
+.footer a { color: #cc0000; text-decoration: none; display: block; margin: 8px 0; font-weight: bold; }
+.float-wa { position: fixed; bottom: 20px; right: 20px; z-index: 999; background: #25D366; color: white; width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 32px; text-decoration: none; box-shadow: 0 4px 15px rgba(0,0,0,0.3); animation: bounce 1.5s infinite; }
+@keyframes bounce { 0%,100% { transform: translateY(0) rotate(-5deg); } 50% { transform: translateY(-12px) rotate(5deg); } }
+.bell { position: absolute; top: -8px; right: -5px; background: #cc0000; width: 28px; height: 28px; border-radius: 50%; font-size: 16px; display: flex; align-items: center; justify-content: center; animation: ring 1s infinite; }
+@keyframes ring { 0%,100% { transform: rotate(-15deg); } 50% { transform: rotate(15deg); } }
+.sunflower-row { display: flex; justify-content: center; gap: 10px; font-size: 32px; margin: 10px 0; }
+.jingle-box { background: rgba(255,255,255,0.9); padding: 10px; border-radius: 12px; margin-top: 10px; }
+</style>
+</head>
+<body>
+
+<a class="float-wa" href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20Merry%20Christmas!%20I%20want%20to%20order%20a%20cake">💬<span class="bell">🔔</span></a>
+
+<div class="christmas-bar"><span>🎄 MERRY CHRISTMAS 🎄 HAPPY NEW YEAR 🎄 FROM CAKES CONNECT UGANDA 🎄 CHEF EDDY & AARON KAY 🎄 ORDER YOUR CHRISTMAS CAKE NOW 🎄 🔔 JINGLE BELLS 🔔 🌻🌻🌻</span></div>
+
+<div class="top"><b>🎅 Cakes Connect Uganda</b><a class="btn btn-red" style="padding:10px 15px; font-size:16px;" href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20to%20order%20a%20cake">Order Now</a></div>
+
+<!-- HERO - TRANSPARENT TEXT -->
+<div class="hero">
+<h1>🎄 Cakes Connect Uganda 🎄</h1>
+<p>🎅 MERRY CHRISTMAS & HAPPY NEW YEAR! 🎅</p>
+<p>🌻 Sweet Cakes, Delivered Anywhere in Uganda 🌻</p>
+<p>By Chef Eddy | Aaron Kay | Bukaya, Jinja</p>
+<div class="jingle-box">
+<p style="color:#cc0000; text-shadow:none; font-size:16px; margin:0;">🔔 Tap Play - Real Jingle Bells Sound 🔔</p>
+<!-- REAL JINGLE BELLS SOUND -->
+<audio controls autoplay loop style="width:260px; margin-top:5px;">
+<source src="https://www.soundjay.com/christmas/sounds/jingle-bells-1.mp3" type="audio/mpeg">
+<source src="https://cdn.pixabay.com/audio/2022/11/22/audio_2c8c7b4b8c.mp3" type="audio/mpeg">
+Your browser does not support audio.
+</audio>
+</div>
+<a class="btn" href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20Merry%20Christmas!%20I%20want%20to%20order%20a%20Christmas%20cake">🎄 Order Christmas Cake on WhatsApp 🎄</a>
+</div>
+
+<!-- MERRY CHRISTMAS + SUNFLOWERS + BLURRED CAKE BACKGROUND -->
+<div class="box christmas-box">
+<h2>🎅 MERRY CHRISTMAS FROM CHEF EDDY & AARON KAY! 🎄</h2>
+<div class="sunflower-row">🌻 🌻 🌻 🌻 🌻 🌻 🌻</div>
+<p><b>We wish you a Merry Christmas and a Happy New Year!</b> May your family have love, joy, peace and sweet cakes this festive season. Santa is coming with a cake! 🎅🎂</p>
+<p><b>CHRISTMAS SPECIAL:</b> Order any cake from 60,000 to 200,000 UGX - Solid Icing Sugar Mix - Beautiful, Fresh, Sweet!</p>
+<p>🌻 Sunflowers for love | 🔔 Bells for joy | 🎄 Christmas for family | 🎂 Cake for happiness</p>
+<a class="btn btn-gold" href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20Merry%20Christmas!%20I%20want%20Christmas%20offer">🎁 Claim Christmas Offer 🎁</a>
+</div>
+
+<!-- ABOUT US - NOW WITH CAKEY BACKGROUND -->
+<div class="box box-cake1"><h2>About Us</h2><p><b>Cakes Connect Uganda</b> is in <b>Bukaya, Jinja, Uganda</b>. Our Boss is <b>Chef Eddy</b>. Contact person is <b>Aaron Kay</b>. All cakes are made with <b>Solid Icing Sugar Mix</b> - smooth, sweet, beautiful, strong icing.</p><p>Location: Bukaya, Jinja, Uganda<br>Delivery to all parts of Uganda<br>Contact Aaron Kay: +256 730 139 432</p></div>
+
+<div class="box box-cake2"><h2>🎓 Learn With Chef Eddy</h2><p>Physical Training - Come to Bukaya, Jinja<br>Online Teaching - Learn from home on WhatsApp / Video Call<br><b>Christmas Class:</b> Learn to make Christmas cakes!</p><a class="btn" href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20to%20join%20cake%20training">Join Training</a></div>
+
+<div class="box box-cake3"><h2>🎁 Gift a Cake This Christmas</h2><p>Want to surprise someone? We make Gift Cake + Christmas Card. You pay, we deliver with love. 🌻</p><a class="btn btn-red" href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20to%20send%20a%20Christmas%20cake%20gift">🎁 Send a Christmas Gift 🎁</a></div>
+
+<h2>🎄 Our Beautiful Christmas Cakes - 60,000 to 200,000 UGX - Solid Icing Sugar Mix 🎄</h2>
+<p>Tap photo for full details</p>
+<div class="gallery">
+<!-- REMOVED: 150k Mr & Mrs and Christmas Wedding Cake - GONE -->
+<div class="card"><a href="#cake1" style="padding:0; background:none;"><img src="white-rose-cake.jpg"></a><p>1. White Christmas Cake - 180,000 UGX</p><a class="view" href="#cake1">Tap for Details</a><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20White%20Christmas%20Cake">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600"><p>2. Chocolate Birthday - 65,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%202">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600"><p>3. Cupcakes Box - 60,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%203">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1562777717-dc6984f65a63?w=600"><p>4. Chocolate Cake - 70,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%204">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600"><p>5. Vanilla Cake - 60,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%205">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=600"><p>6. Red Velvet - 75,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%206">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1542826438-bd32f43d626f?w=600"><p>7. Fruit Cake - 80,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%207">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1587668178277-295251f9b6e7?w=600"><p>8. Anniversary Cake - 90,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%208">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=600"><p>9. Baby Shower Cake - 85,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%209">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=600"><p>10. Gift Cake Box - 100,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%2010">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?w=600"><p>11. White Wedding - 120,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%2011">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600"><p>12. Pink Birthday - 65,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%2012">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600"><p>13. Chocolate Love - 70,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%2013">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=600"><p>14. Strawberry Cake - 80,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%2014">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600"><p>15. Mini Cupcakes - 60,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%2015">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1562777717-dc6984f65a63?w=600"><p>16. Dark Chocolate - 75,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%2016">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1542826438-bd32f43d626f?w=600"><p>17. Lemon Cake - 65,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%2017">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1587668178277-295251f9b6e7?w=600"><p>18. Love Anniversary - 95,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%2018">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=600"><p>19. Baby Shower Pink - 90,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%2019">Order Now</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=600"><p>20. Premium Celebration - 200,000 UGX</p><a href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20Cake%2020">Order Now</a></div>
+</div>
+
+<h2>🎄 Full Details - Solid Icing Sugar Mix 🎄</h2>
+<div class="detail" id="cake1"><img src="white-rose-cake.jpg"><h3>1. White Christmas Cake - 180,000 UGX</h3><p><b>Information:</b> Pure white cake with white roses, clean and classy for Christmas.</p><p><b>Quality:</b> Premium, serves 30-35. <b>Icing:</b> Solid Icing Sugar Mix.</p><p><b>Ingredients:</b> Flour, Sugar, Eggs, Butter, Milk, Vanilla, Solid Icing Sugar, White Roses.</p><a class="btn" href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20I%20want%20White%20Christmas%20Cake">Order This Cake</a></div>
+
+<div class="box christmas-box" style="text-align:center;">
+<h2>🌻🌻🌻 MERRY CHRISTMAS! 🌻🌻🌻</h2>
+<p style="font-size:22px;">🎅 Santa Says: Order Your Cake Today! 🎅</p>
+<p>🔔 Jingle Bells, Jingle Bells, Jingle All The Way! 🔔</p>
+<p>From Chef Eddy & Aaron Kay - Bukaya, Jinja</p>
+<a class="btn btn-red" href="https://wa.me/256730139432?text=Hello%20Aaron%20Kay!%20Merry%20Christmas!%20I%20want%20to%20order">🎄 ORDER NOW - MERRY CHRISTMAS 🎄</a>
+</div>
+
+<div class="footer"><h3>🎄 Contact Us - Merry Christmas 🎄</h3><a href="https://wa.me/256730139432">WhatsApp Aaron Kay: +256 730 139 432</a><a href="tel:+256730139432">Call Aaron Kay: +256 730 139 432</a><p>Location: Bukaya, Jinja, Uganda</p><p>Boss: Chef Eddy | Contact: Aaron Kay</p><p>Delivery: 8am - 6pm daily, to all parts of Uganda - Christmas delivery available!</p><h3>Follow Us</h3><a href="https://www.tiktok.com/search?q=Aaron%20Kay">TikTok: Aaron Kay</a><a href="https://www.instagram.com/">Instagram: Aaron Kay</a><a href="https://x.com/">Twitter / X</a><p style="color:#999; font-size:13px;">2026 Cakes Connect Uganda - Chef Eddy & Aaron Kay. Merry Christmas & Happy New Year!</p></div>
+</body>
+  </html><!DOCTYPE html><!DOCTYPE html>
 <html><!DOCTYPE html><!DOCTYPE htm<!DOCTYPE html>
 <html>
 <head><!DOCTYPE html>
